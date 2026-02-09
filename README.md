@@ -1,2 +1,2 @@
 # OmniFoods
-This is a demo website for a restaurants
+This is a demo website for a restaurant
